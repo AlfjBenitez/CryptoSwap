@@ -1,0 +1,13 @@
+{
+  "name": "cryptoswap-c2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CryptoSwap C2 config server",
+  "main": "c2_server.js",
+  "scripts": {
+    "start": "node c2_server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
